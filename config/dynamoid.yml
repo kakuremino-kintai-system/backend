@@ -1,0 +1,17 @@
+development:
+  access_key: <%= ENV['AWS_ACCESS_KEY_ID'] %>
+  secret_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
+  region: ap-northeast-1
+  # endpoint: http://localhost:8000   # ローカルDynamoDBを使う場合（AWS本番なら削除OK）
+
+test:
+  access_key: <%= ENV['AWS_ACCESS_KEY_ID'] %>
+  secret_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
+  region: ap-northeast-1
+  endpoint: http://localhost:8000   # テスト用にローカルDynamoDBを使う
+
+production:
+  access_key: <%= ENV['AWS_ACCESS_KEY_ID'] %>
+  secret_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
+  region: ap-northeast-1
+  # endpoint は AWS 本番環境なら不要
